@@ -1,0 +1,9 @@
+# Updated requirements.txt
+langchain
+langchain-core
+langchain-anthropic
+langchain-huggingface
+langchain-qdrant
+qdrant-client
+pandas
+python-dotenv
